@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raehan Hartono — Industrial Engineering Portfolio</title>
+  <meta name="description" content="Portofolio Mohamad Raehan Vigo Hartono — Mahasiswa S1 Teknik Industri Universitas Mercu Buana, Finished Goods Warehouse & Supply Chain Operations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Floating Pill Navbar -->
+  <div class="nav-wrap">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-badge" id="navMonogram">R</span>
+        <span id="navBrandName">RAEHAN</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#work">WORK</a>
+        <a href="#what-i-can-do">WHAT I CAN DO</a>
+        <a href="#about">ABOUT</a>
+        <a href="#awards">AWARDS</a>
+        <a href="#trainings">EXPERIENCE</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle Light/Dark Mode" title="Ganti Tema">
+          <span id="themeIcon">☀</span>
+        </button>
+        <a href="#contact" class="hire-btn">Hire Me</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka Menu">☰</button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Left Floating Appreciation / Coffee Counter Pill -->
+  <button type="button" class="coffee-pill" id="coffeePill" title="Apresiasi / Support Portofolio">
+    <span>☕</span>
+    <span id="coffeeCount">306</span>
+    <span class="coffee-hover-text">Appreciate this work</span>
+  </button>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="hero-marquee-wrap" aria-hidden="true">
+      <div class="hero-marquee-track" id="heroMarqueeTrack">
+        <span class="hero-marquee-text">HARTONO RAEHAN • INDUSTRIAL ENGINEERING •</span>
+        <span class="hero-marquee-text">HARTONO RAEHAN • INDUSTRIAL ENGINEERING •</span>
+      </div>
+    </div>
+
+    <div class="hero-portrait-stage">
+      <div class="hero-badge-strip">
+        <span class="hero-badge-dot"></span>
+        <span>S1 Teknik Industri · Mercu Buana · Warehouse &amp; SCM</span>
+      </div>
+      <div class="hero-portrait-frame" id="heroPortraitFrame"></div>
+    </div>
+
+    <a href="#work" class="scroll-indicator">SCROLL DOWN</a>
+  </header>
+
+  <main>
+    <!-- Section 1: Selected Work Gallery -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">SELECTED WORK</span>
+            <h2 class="section-title">Work Gallery</h2>
+            <p class="section-subtitle">
+              Kumpulan proyek operasional gudang, analisis Teknik Industri, sistem kontrol kualitas, dan manajemen acara.
+            </p>
+          </div>
+          <a href="work.html" class="btn-outline">View More Projects →</a>
+        </div>
+
+        <div class="gallery-stage" id="galleryStage">
+          <button type="button" class="gallery-nav-btn prev" id="galleryPrev" aria-label="Proyek Sebelumnya">‹</button>
+          <button type="button" class="gallery-nav-btn next" id="galleryNext" aria-label="Proyek Berikutnya">›</button>
+          <!-- Cards rendered by JS -->
+        </div>
+
+        <div class="gallery-dots" id="galleryDots"></div>
+
+        <div class="gallery-caption" id="galleryCaption">
+          <h3 id="galleryActiveTitle"></h3>
+          <p id="galleryActiveDesc"></p>
+          <button type="button" class="btn-outline" id="galleryViewBtn">View Project →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: What I Can Do -->
+    <section class="section" id="what-i-can-do">
+      <div class="container">
+        <div class="capabilities-layout">
+          <div>
+            <span class="eyebrow">MY CAPABILITIES</span>
+            <h2 class="section-title">What I Can Do</h2>
+            <p class="section-subtitle">
+              Menggabungkan keahlian operasional gudang (SAP, Spectralink, MLS) dengan analisis Teknik Industri (Minitab, SPSS, POM-QM, AutoCAD) untuk efisiensi proses bisnis.
+            </p>
+
+            <div class="tool-grid-wrap">
+              <div class="tool-grid" id="toolGrid"></div>
+              <div class="tool-active-label" id="toolActiveLabel">Arahkan kursor ke ikon untuk melihat detail keahlian</div>
+            </div>
+          </div>
+
+          <div class="capability-cards" id="capabilityCards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: About Me -->
+    <section class="section" id="about">
+      <div class="container">
+        <span class="eyebrow">ABOUT ME</span>
+        <h2 class="typewriter-heading">
+          <span id="typewriterText"></span><span class="typewriter-cursor"></span>
+        </h2>
+
+        <div class="about-main-card">
+          <div class="about-photo" id="aboutPhoto"></div>
+          <div>
+            <div class="about-name-row">
+              <span id="aboutFullName">MOHAMAD RAEHAN VIGO HARTONO</span>
+              <span class="verified-badge" title="Verified Profile">✓</span>
+            </div>
+
+            <div class="about-stats" id="aboutStats"></div>
+
+            <p class="about-bio" id="aboutBio"></p>
+            <p style="margin: 0; font-size: 0.92rem;">
+              Ingin melihat detail lengkap pengalaman saya?
+              <a href="#contact" class="resume-inline-link" id="aboutResumeLink">Download my resume.</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="about-bento-row" id="aboutBentoRow"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Awards and Achievements -->
+    <section class="section" id="awards">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">RECOGNITION</span>
+            <h2 class="section-title">Awards and Achievements</h2>
+            <p class="section-subtitle">
+              Pencapaian akademik, hibah seleksi PKM, pengalaman industri, serta kepemimpinan organisasi mahasiswa.
+            </p>
+          </div>
+        </div>
+
+        <div class="awards-grid">
+          <div class="photo-mosaic" id="awardsMosaic"></div>
+          <div class="award-list" id="awardsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Experience & Organizations -->
+    <section class="section" id="trainings">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">GROWTH &amp; EXPERIENCE</span>
+            <h2 class="section-title">Experience &amp; Organizations</h2>
+            <p class="section-subtitle">
+              Pengalaman magang industri di PT Indah Kiat Pulp &amp; Paper Tbk serta rekam jejak kepanitiaan dan organisasi Teknik Industri.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-list" id="experienceList"></div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="container">
+      <div class="cta-banner">
+        <div>
+          <span class="eyebrow">HAVE A PROJECT OR ROLE IN MIND?</span>
+          <h2>Let's optimize something<br />impactful together.</h2>
+        </div>
+        <a href="#contact" class="btn-outline">Hire Me →</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">GET IN TOUCH</span>
+            <h2 class="contact-huge">LET'S<br />WORK<br />TOGETHER</h2>
+            <p class="section-subtitle" style="margin-bottom: 24px;">
+              Terbuka untuk peluang di bidang Supply Chain Management, Warehouse Operations, Quality Control, Production Planning, dan Industrial Engineering.
+            </p>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-outline" id="contactResumeBtn">
+              DOWNLOAD RESUME →
+            </a>
+          </div>
+
+          <div class="contact-cards">
+            <a href="mailto:raehanhartono@gmail.com" class="contact-card" id="emailCard">
+              <div class="contact-card-left">
+                <div class="contact-icon-box">✉</div>
+                <div>
+                  <small>01 EMAIL</small>
+                  <strong id="contactEmailText">raehanhartono@gmail.com</strong>
+                </div>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/mohamad-raehan-vigo-hartono-6116a7387/" target="_blank" rel="noopener noreferrer" class="contact-card" id="linkedinCard">
+              <div class="contact-card-left">
+                <div class="contact-icon-box">in</div>
+                <div>
+                  <small>02 LINKEDIN</small>
+                  <strong id="contactLinkedinText">linkedin.com/in/mohamad-raehan-vigo-hartono</strong>
+                </div>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <a href="https://wa.me/6282211533107" target="_blank" rel="noopener noreferrer" class="contact-card" id="phoneCard">
+              <div class="contact-card-left">
+                <div class="contact-icon-box">☎</div>
+                <div>
+                  <small>03 WHATSAPP / PHONE</small>
+                  <strong id="contactPhoneText">+62 822-1153-3107</strong>
+                </div>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <button type="button" class="btn-primary" id="openMessageBtn" style="margin-top: 6px; width: 100%;">
+              SEND ME A MESSAGE →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="footerYear"></span> Mohamad Raehan Vigo Hartono — Industrial Engineering Portfolio</span>
+      <span id="apiStatusFooter" style="font-family: var(--font-mono); font-size: 0.72rem;">Backend: Ready</span>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Right Send Me a Message Drawer -->
+  <div class="message-drawer" id="messageDrawer" role="dialog" aria-label="Send Me a Message">
+    <div class="drawer-header">
+      <span>Send Me a Message</span>
+      <div class="drawer-controls">
+        <button type="button" id="minimizeDrawerBtn" title="Minimize">─</button>
+        <button type="button" id="closeDrawerBtn" title="Close">✕</button>
+      </div>
+    </div>
+    <div class="drawer-body">
+      <form id="contactForm">
+        <div class="form-field">
+          <label for="msgName">FULL NAME</label>
+          <input type="text" id="msgName" name="name" placeholder="Nama lengkap / HR / Recruiter" required />
+        </div>
+        <div class="form-field">
+          <label for="msgEmail">EMAIL ADDRESS</label>
+          <input type="email" id="msgEmail" name="email" placeholder="nama@perusahaan.com" required />
+        </div>
+        <div class="form-field">
+          <label for="msgBody">MESSAGE</label>
+          <textarea id="msgBody" name="message" rows="3" placeholder="Ceritakan peluang kerja, proyek, atau pertanyaan Anda..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" id="sendMsgSubmit" style="width: 100%;">SEND MESSAGE →</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:14px;">
+        <div>
+          <span class="eyebrow" id="modalSubtitle">PROJECT DETAIL</span>
+          <h3 id="modalTitle" style="margin:0; font-size:1.5rem;"></h3>
+        </div>
+        <button type="button" id="closeModalBtn" class="theme-btn" aria-label="Tutup Modal">✕</button>
+      </div>
+      <p id="modalDesc" style="color: var(--text-muted); margin-bottom: 18px;"></p>
+      <div class="tag-cloud" id="modalTags" style="margin-bottom: 20px;"></div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="#" target="_blank" rel="noopener noreferrer" id="modalDriveBtn" class="btn-primary">Buka Lampiran Google Drive ↗</a>
+        <button type="button" id="closeModalFooterBtn" class="btn-outline">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

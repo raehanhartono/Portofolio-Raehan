@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archive — Mohamad Raehan Vigo Hartono</title>
+  <meta name="description" content="Arsip lengkap proyek Teknik Industri, operasional warehouse SAP/MLS/Spectralink, dan dokumentasi organisasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Floating Pill Navbar (Archive Variant matching Video) -->
+  <div class="nav-wrap">
+    <nav class="navbar" aria-label="Archive Navigation">
+      <a href="index.html" class="brand" title="Kembali ke Beranda">
+        <span class="brand-badge">R</span>
+        <span>RAEHAN</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#technical" class="active">TECHNICAL</a>
+        <a href="#digital">DIGITAL</a>
+        <a href="index.html">HOME</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle Light/Dark Mode">
+          <span id="themeIcon">☀</span>
+        </button>
+        <a href="index.html#contact" class="hire-btn">Hire Me</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka Menu">☰</button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Left Floating Appreciation Counter -->
+  <button type="button" class="coffee-pill" id="coffeePill" title="Apresiasi / Support">
+    <span>☕</span>
+    <span id="coffeeCount">306</span>
+    <span class="coffee-hover-text">Appreciate this work</span>
+  </button>
+
+  <main style="padding-top: 86px;">
+    <!-- Technical & Engineering Archive -->
+    <section class="section" id="technical">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">ARCHIVE</span>
+            <h1 class="section-title">Technical Projects</h1>
+            <p class="section-subtitle">
+              Kumpulan lengkap studi kasus operasional gudang, kontrol kualitas statistik, tata letak fasilitas, dan proyek Teknik Industri.
+            </p>
+          </div>
+          <a href="index.html#work" class="btn-outline">← Back to Gallery</a>
+        </div>
+
+        <div id="archiveTechnicalList"></div>
+      </div>
+    </section>
+
+    <!-- Digital & Operational Systems -->
+    <section class="section" id="digital" style="padding-top: 40px;">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">DIGITAL PROJECTS</span>
+            <h2 class="section-title">Beyond Operations</h2>
+            <p class="section-subtitle">
+              Sistem dokumentasi Google Drive, integrasi API Google Apps Script, serta template analitik Excel &amp; operasional organisasi.
+            </p>
+          </div>
+        </div>
+
+        <div class="digital-grid" id="archiveDigitalGrid"></div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="cta-banner">
+        <div>
+          <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
+          <h2>Let's build<br />something useful.</h2>
+        </div>
+        <a href="index.html#contact" class="btn-outline">Hire Me →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="footerYear"></span> Mohamad Raehan Vigo Hartono</span>
+      <a href="index.html">← Kembali ke Halaman Utama</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
